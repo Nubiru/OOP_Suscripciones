@@ -1,0 +1,28 @@
+{
+  "name": "oop-suscripciones",
+  "version": "1.0.0",
+  "description": "Sistema de Gestion de Suscripciones y Facturacion Premium — POO con principios SOLID y patrones de diseno (Singleton, Factory Method, Repository, Observer, MVC)",
+  "scripts": {
+    "start": "npx ts-node src/main.ts",
+    "demo": "npx ts-node src/main.ts",
+    "build": "tsc"
+  },
+  "keywords": [
+    "oop",
+    "solid",
+    "design-patterns",
+    "typescript",
+    "singleton",
+    "factory-method",
+    "repository",
+    "observer",
+    "mvc"
+  ],
+  "author": "Gabriel Osemberg",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.0"
+  }
+}
